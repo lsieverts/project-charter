@@ -1,0 +1,58 @@
+name: Skill Feedback & Suggestions
+description: Share what worked, what felt clunky, or how we can improve the Project Charter skill.
+title: "[Feedback]: "
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for trying out **Project Charter**! Your feedback helps make this skill more useful for real project teams across different AI tools.
+
+  - type: dropdown
+    id: feedback_type
+    attributes:
+      label: What kind of feedback is this?
+      options:
+        - Suggestion to improve the questions or facilitation flow
+        - Issue with a specific AI tool or model
+        - Documentation or installation confusion
+        - What worked well / team story
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: ai_tool
+    attributes:
+      label: Which AI tool and model did you use?
+      description: Helps us ensure the skill stays portable across platforms.
+      placeholder: e.g., Antigravity (Gemini), Claude Code, Codex, Cursor
+
+  - type: dropdown
+    id: session_type
+    attributes:
+      label: How did you run the chartering session?
+      options:
+        - Full project team live together
+        - Sponsor or delegate solo
+        - Async team notes / existing draft
+        - Just testing / exploring
+
+  - type: textarea
+    id: details
+    attributes:
+      label: What happened or what would make this better?
+      description: Feel free to share specific questions that felt unclear, awkward, or especially helpful.
+      placeholder: Share your thoughts here...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: alignment
+    attributes:
+      label: Did the skill help clarify your project charter?
+      options:
+        - Yes — significantly
+        - Somewhat
+        - Not really
+        - Haven't finished a full session yet

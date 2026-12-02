@@ -43,7 +43,13 @@ project-charter/
 ## Using This Plugin / Skill
 
 - **Antigravity:** Copy or symlink this repository into `~/.gemini/config/plugins/project-charter`.
-- **Other AI Agents (Claude Code, Codex, Cursor, Windsurf, etc.):** Copy `skills/project-charter/` into your agent's skills directory (or install via `npx skills add lsieverts/project-charter` once public).
+- **Other AI Agents (Claude Code, Codex, Cursor, Windsurf, etc.):** Copy `skills/project-charter/` into your agent's skills directory, or install via:
+  ```bash
+  npx skills add lsieverts/project-charter
+  ```
+
+## Feedback
+Tried `project-charter` with your team? I'd love to hear what worked and what could be sharper — [open a feedback issue](https://github.com/lsieverts/project-charter/issues/new/choose).
 
 ## Acknowledgements & Inspiration
 This skill's interactive facilitation and packaging approach was inspired by the work of:
