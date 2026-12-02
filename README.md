@@ -2,26 +2,24 @@
 
 An AI agent plugin and portable skill for facilitating structured **Project Charter** conversations with a project team (or Sponsor/delegate), grounded in [Lisa Sieverts' Facilitated Change](https://lisasieverts.com) chartering methodology.
 
-Instead of acting like a passive fill-in-the-blank form, `project-charter` acts as a warm, crisp executive facilitator: it guides the team through **4 focused rounds**, challenges vague language and hidden trade-offs, enforces real baselines and forced priority rankings, and produces a clean, shareable Markdown Project Charter.
+Instead of acting like a passive fill-in-the-blank form, `project-charter` acts as a warm, crisp executive facilitator: it guides the team **one question at a time**, challenges vague language and hidden trade-offs, enforces real baselines and forced priority rankings, and produces a clean, shareable Markdown Project Charter.
 
-## What It Covers (4 Rounds, 11 Sections)
+## What It Covers (12 Steps, One Question at a Time)
 
-1. **Why & What**
-   - **The Need** (current problem or opportunity — no solution-smuggling)
-   - **The One-Sentence Summary** (`The [team] will [verb] a [deliverable] for [primary customer].`)
-   - **The Product Goal** (short, simple, inspiring — written in **present tense** as if already happened)
-2. **Done & Success**
-   - **Tangible Deliverables** (major parts and pieces that define "done")
-   - **Success Metrics** (pass/fail criteria with a current baseline and known measurement method)
-3. **Trade-offs & Reality**
-   - **Project Priorities** (forced ranking **1–7, no ties**: Scope, Schedule, Cost, Quality, Team Satisfaction, Stakeholder Satisfaction, ROI)
-   - **Project Obstacles**
-   - **Operating Environment**
-4. **People & Power (`RACI-O`)**
-   - **Core Team**
-   - **Crucial Stakeholders** (those few who can *kill or save* the project; Sponsor required)
-   - **Other Stakeholders** (including regulators, other departments, and potential opponents; no duplicates)
-   - **RACI-O Key:** Responsible, Accountable, Consulted, Informed, **Out of the Loop**
+1. **The Need** (current problem or opportunity — no solution-smuggling)
+2. **The One-Sentence Summary** (`The [team] will [verb] a [deliverable] for [primary customer].`)
+3. **The Product Goal** (short, simple, inspiring — written in **present tense** as if already happened)
+4. **Tangible Deliverables** (major parts and pieces that define "done")
+5. **Success Metrics** (pass/fail criteria with a current baseline and known measurement method)
+6. **Project Priorities** (forced ranking **1–7, no ties**: Scope, Schedule, Cost, Quality, Team Satisfaction, Stakeholder Satisfaction, ROI)
+7. **Project Obstacles**
+8. **Operating Environment**
+9. **Core Team** (`RACI-O`)
+10. **Crucial Stakeholders** (those few who can *kill or save* the project; Sponsor required; `RACI-O`)
+11. **Other Stakeholders** (including regulators, other departments, and potential opponents; no duplicates; `RACI-O`)
+12. **Project Name, Written By, and Date** *(asked last, once the project is crystal clear)*
+
+*(**RACI-O Key:** Responsible, Accountable, Consulted, Informed, **Out of the Loop**)*
 
 ## Authority Model
 - **The project team owns the charter decisions.**

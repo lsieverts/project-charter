@@ -2,7 +2,7 @@
   "name": "project-charter",
   "displayName": "Project Charter",
   "version": "1.0.0",
-  "description": "Facilitate a structured, 4-round Project Charter interview for a project team (or Sponsor/delegate) covering need, one-sentence summary, present-tense goal, deliverables, baseline-backed metrics, forced 1-7 priorities, obstacles, operating environment, and RACI-O stakeholders.",
+  "description": "Facilitate a structured, one-question-at-a-time Project Charter interview for a project team (or Sponsor/delegate) covering need, one-sentence summary, present-tense goal, deliverables, baseline-backed metrics, forced 1-7 priorities, obstacles, operating environment, RACI-O stakeholders, and project naming.",
   "author": {
     "name": "Lisa Sieverts",
     "url": "https://lisasieverts.com"
