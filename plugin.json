@@ -1,0 +1,16 @@
+{
+  "name": "project-charter",
+  "displayName": "Project Charter",
+  "version": "0.1.0",
+  "description": "Facilitate a structured project chartering interview to align sponsors and teams on purpose, scope, success criteria, stakeholders, risks, and governance.",
+  "author": {
+    "name": "Lisa Sieverts",
+    "url": "https://lisasieverts.com"
+  },
+  "repository": "https://github.com/lsieverts/project-charter",
+  "suggestedPrompts": [
+    "Help me draft a project charter for a new initiative",
+    "Interview me to clarify scope, stakeholders, and success criteria for this project",
+    "Review and stress-test our existing project charter for missing decisions or risks"
+  ]
+}
