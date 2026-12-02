@@ -1,16 +1,17 @@
 {
   "name": "project-charter",
   "displayName": "Project Charter",
-  "version": "0.1.0",
-  "description": "Facilitate a structured project chartering interview to align sponsors and teams on purpose, scope, success criteria, stakeholders, risks, and governance.",
+  "version": "1.0.0",
+  "description": "Facilitate a structured, 4-round Project Charter interview for a project team (or Sponsor/delegate) covering need, one-sentence summary, present-tense goal, deliverables, baseline-backed metrics, forced 1-7 priorities, obstacles, operating environment, and RACI-O stakeholders.",
   "author": {
     "name": "Lisa Sieverts",
     "url": "https://lisasieverts.com"
   },
+  "homepage": "https://lisasieverts.com",
   "repository": "https://github.com/lsieverts/project-charter",
   "suggestedPrompts": [
-    "Help me draft a project charter for a new initiative",
-    "Interview me to clarify scope, stakeholders, and success criteria for this project",
-    "Review and stress-test our existing project charter for missing decisions or risks"
+    "Facilitate a Project Charter session with our team for a new initiative",
+    "Help me sharpen and gap-check this draft Project Charter",
+    "Walk me through creating a Project Charter as the Project Sponsor"
   ]
 }
