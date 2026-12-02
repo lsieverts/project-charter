@@ -45,5 +45,10 @@ project-charter/
 - **Antigravity:** Copy or symlink this repository into `~/.gemini/config/plugins/project-charter`.
 - **Other AI Agents (Claude Code, Codex, Cursor, Windsurf, etc.):** Copy `skills/project-charter/` into your agent's skills directory (or install via `npx skills add lsieverts/project-charter` once public).
 
+## Acknowledgements & Inspiration
+This skill's interactive facilitation and packaging approach was inspired by the work of:
+- **[pm-brain](https://github.com/phuryn/pm-brain)** by Paweł Huryn
+- **[AI Hero — `grill-with-docs` / `grill-me`](https://www.aihero.dev/skills-grill-with-docs)** by Matt Pocock
+
 ## Author & License
 Created by **Lisa Sieverts** ([Facilitated Change](https://lisasieverts.com)). Released under the [MIT License](./LICENSE).
