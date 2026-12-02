@@ -31,15 +31,15 @@ Walk through the **11 sections** in **4 logical rounds**. Keep each round concis
 ---
 
 ### Round 1: Why & What
-Ask the team to establish:
-1. **Project Name, Written By, and Date**
-2. **THE NEED** — Why should this project be launched? Focus strictly on the **problems or opportunities in the current situation** that must be addressed.
+Start directly with **THE NEED** (save Project Name / Written By / Date for the end of Round 1, once the team has clarified what the project is really about):
+1. **THE NEED** — Ask this first, using coaching language like: *"What is the problem you are trying to solve with this project? Often, we use phrases like 'we can't', 'our customers say', or 'we wish we could' when we are writing THE NEED. Focus strictly on the problems or opportunities in the current situation — resist describing the solution here."*
    - *Facilitation check:* Push back if the team smuggles a solution into *The Need* ("We need a new CRM" → "What problem in the current situation makes a new CRM necessary?").
-3. **THE ONE-SENTENCE SUMMARY** — Must follow the exact form **"Who will do what for whom?"**:
+2. **THE ONE-SENTENCE SUMMARY** — Must follow the exact form **"Who will do what for whom?"**:
    > `The [name of team] will [build, develop, design, implement, etc.] a [name of deliverable] for [primary customer].`
    - *Facilitation check:* Refuse multi-sentence summaries or fuzzy verbs ("improve", "explore"). Propose a crisp draft sentence using the exact formula and ask the team to edit or confirm.
-4. **THE PRODUCT GOAL** — In what way are things better once this project is complete? What does this work make possible for customers and the organization?
+3. **THE PRODUCT GOAL** — In what way are things better once this project is complete? What does this work make possible for customers and the organization?
    - *Facilitation check:* Must be written in the **present tense**, as though it has already happened. Must be **short, simple, and inspiring** — not a task list.
+4. **Project Name, Written By, and Date** — Once the Need, Summary, and Goal are clear, confirm the working Project Name, who to list under Written By, and the Date.
 
 ---
 
